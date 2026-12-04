@@ -1,10 +1,10 @@
 ---
 document_id: "university_computer_graphics_de:lernweg"
 series_id: "university_computer_graphics_de:_index"
-series_part: 36
-document_version: "0.1.16"
+series_part: 48
+document_version: "0.1.17"
 created: "2026-12-02"
-updated: "2026-12-02"
+updated: "2026-12-04"
 title: "Studienweg – Computergrafik"
 author: "Stephan Kühn"
 document_type: "Studienweg"
@@ -63,6 +63,15 @@ Bearbeite die verfügbaren Lektionen in Reihenfolge. Halte pro Lektion eine Rech
 
 ## Geplanter Lernweg {#S2}
 
-Die weiteren Module in der Kursübersicht bauen auf dem Einstieg auf. Zuerst werden mathematische und fachliche Grundlagen ausgebaut, dann Algorithmen und Anwendungsprofile behandelt. Im Abschlussprojekt sollen ein eigener Entwurf, eine Baseline, reproduzierbare Tests, Fehleranalyse und ein kurzer Bericht zusammengeführt werden. Die noch nicht verlinkten Module und das Projekt sind noch nicht ausgearbeitet.
+Die weiteren Module in der Kursübersicht bauen auf dem Einstieg auf. Zuerst werden mathematische und fachliche Grundlagen ausgebaut, dann Algorithmen und Anwendungsprofile behandelt. Im Abschlussprojekt sollen ein eigener Entwurf, eine Baseline, reproduzierbare Tests, Fehleranalyse und ein kurzer Bericht zusammengeführt werden. Die nachstehenden Vertiefungen ergänzen den vorhandenen Projektweg.
 
 [Übersicht](20-Overview.md) · [Quellen](60-Sources.md)
+
+## Erweiterte Wahl- und Brückenprofile {#S3}
+
+M10 vor M11–M13 bearbeiten; M11 vor M12, M5 und M11 vor M13. M9 bleibt das Projektmodul; wahlweise können die Vertiefungen vor dem Projekt bearbeitet werden.
+
+- [M10 – Numerische Methoden](30-M10-L01.md) · Bachelor–Master-Brücke
+- [M11 – GPU-Programmierung](30-M11-L01.md) · Master · Wahlpflicht
+- [M12 – Moderne Grafik-APIs](30-M12-L01.md) · Master · Wahlpflicht
+- [M13 – Echtzeit-Lichttransport](30-M13-L01.md) · Master · Vertiefung

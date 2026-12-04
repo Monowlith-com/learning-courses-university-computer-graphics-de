@@ -2,9 +2,9 @@
 document_id: "university_computer_graphics_de:_index"
 series_id: "university_computer_graphics_de:_index"
 series_part: 2
-document_version: "0.1.8"
+document_version: "0.1.9"
 created: "2026-12-02"
-updated: "2026-12-02"
+updated: "2026-12-04"
 title: "Kursübersicht – Computergrafik"
 author: "Stephan Kühn"
 document_type: "Kursübersicht"
@@ -25,7 +25,7 @@ license: "CC BY-NC-SA 4.0 International"
 
 ## Ziel, Voraussetzungen und Umfang {#S1}
 
-Dieser Selbstlernkurs richtet sich an Interessierte auf Hochschulniveau. Grundlagen in Algebra und elementare Programmierkenntnisse sind hilfreich. Ziel ist es, Fachmodelle zu erklären, einfache Algorithmen umzusetzen und Ergebnisse kritisch zu prüfen. Dieser Arbeitsstand enthält 33 Lektionen. Der Entwurf des vollständigen Lehrwegs umfasst 9 Module mit 33 Lektionspositionen. Alle geplanten Lektionspositionen sind ausgearbeitet; Abschlussprüfung steht aus.
+Dieser Selbstlernkurs richtet sich an Interessierte auf Hochschulniveau. Grundlagen in Algebra und elementare Programmierkenntnisse sind hilfreich. Ziel ist es, Fachmodelle zu erklären, einfache Algorithmen umzusetzen und Ergebnisse kritisch zu prüfen. Der Kurs umfasst 13 Module und 45 Lektionen; die Erweiterungen befinden sich in der Abschlussprüfung.
 
 ## Verfügbare Lektionen {#S2}
 
@@ -88,6 +88,38 @@ Dieser Selbstlernkurs richtet sich an Interessierte auf Hochschulniveau. Grundla
 - [M9-L2 – Inverse und differenzierbare Grafik](30-M09-L02.md)
 - [M9-L3 – Eigenes Renderer-Projekt: Entwurf und Umsetzung](30-M09-L03.md)
 - [M9-L4 – Validierung, Profiling, Bericht und Reproduzierbarkeit](30-M09-L04.md)
+
+### M10 – Numerische Methoden
+
+**Niveau:** Bachelor–Master-Brücke
+
+- [M10-L1 – Numerische Stabilität](30-M10-L01.md)
+- [M10-L2 – Lineare Gleichungssysteme](30-M10-L02.md)
+- [M10-L3 – Diskrete Differentialoperatoren](30-M10-L03.md)
+
+### M11 – GPU-Programmierung
+
+**Niveau:** Master · Wahlpflicht
+
+- [M11-L1 – Parallelitätsmodelle](30-M11-L01.md)
+- [M11-L2 – Speicherhierarchie](30-M11-L02.md)
+- [M11-L3 – Compute-Shader](30-M11-L03.md)
+
+### M12 – Moderne Grafik-APIs
+
+**Niveau:** Master · Wahlpflicht
+
+- [M12-L1 – Vulkan-Ressourcen](30-M12-L01.md)
+- [M12-L2 – Synchronisation](30-M12-L02.md)
+- [M12-L3 – Pipeline-Profiling](30-M12-L03.md)
+
+### M13 – Echtzeit-Lichttransport
+
+**Niveau:** Master · Vertiefung
+
+- [M13-L1 – Hardware-Raytracing](30-M13-L01.md)
+- [M13-L2 – Temporale Rekonstruktion](30-M13-L02.md)
+- [M13-L3 – Varianzreduktion](30-M13-L03.md)
 
 ## Lernweg und Nachweise {#S4}
 

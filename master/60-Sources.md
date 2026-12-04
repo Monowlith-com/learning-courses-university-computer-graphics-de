@@ -1,10 +1,10 @@
 ---
 document_id: "university_computer_graphics_de:quellen"
 series_id: "university_computer_graphics_de:_index"
-series_part: 37
-document_version: "0.1.16"
+series_part: 49
+document_version: "0.1.17"
 created: "2026-12-02"
-updated: "2026-12-02"
+updated: "2026-12-04"
 title: "Quellenverzeichnis – Computergrafik"
 author: "Stephan Kühn"
 document_type: "Quellenverzeichnis"
@@ -93,3 +93,45 @@ license: "CC BY-NC-SA 4.0 International"
 - [Pharr, Jakob and Humphreys – Physically Based Rendering, 4th ed.: Transmittance](https://www.pbr-book.org/4ed/Volume_Scattering/Transmittance) · Extinktion und Transmission homogener Medien · Zuletzt abgerufen: 2026-12-02 · [M9-L1](30-M09-L01.md)
 
 - [Pharr, Jakob and Humphreys – Physically Based Rendering, 4th ed.: Volume Scattering Processes](https://www.pbr-book.org/4ed/Volume_Scattering/Volume_Scattering_Processes) · Volumenstreuung und Absorption · Zuletzt abgerufen: 2026-12-02 · [M9-L1](30-M09-L01.md)
+
+## Curriculare Bezüge der Erweiterung {#S2}
+
+- [Universität des Saarlandes – Numerical Algorithms for Visual Computing (SS 2025)](https://www.mia.uni-saarland.de/Teaching/navc25.shtml) · Curriculare Orientierung; Erklärungen und Aufgaben eigenständig erstellt · Zuletzt abgerufen: 2026-12-04 · [M10-L01](30-M10-L01.md), [M10-L02](30-M10-L02.md), [M10-L03](30-M10-L03.md)
+
+- [Universität des Saarlandes – GPU Programming (2020/21); Hardware Accelerated Graphics with Modern Vulkan (2025)](https://graphics.cg.uni-saarland.de/courses/gpu-2020/index.html) · Curriculare Orientierung; Erklärungen und Aufgaben eigenständig erstellt · Zuletzt abgerufen: 2026-12-04 · [M11-L01](30-M11-L01.md), [M11-L02](30-M11-L02.md), [M11-L03](30-M11-L03.md)
+
+- [Universität des Saarlandes – Hardware Accelerated Graphics with Modern Vulkan (2025)](https://graphics.cg.uni-saarland.de/courses/hag-2025/index.html) · Curriculare Orientierung; Erklärungen und Aufgaben eigenständig erstellt · Zuletzt abgerufen: 2026-12-04 · [M11-L01](30-M11-L01.md), [M11-L02](30-M11-L02.md), [M11-L03](30-M11-L03.md)
+
+- [Universität des Saarlandes – Hardware Accelerated Graphics with Modern Vulkan](https://graphics.cg.uni-saarland.de/courses/hag-2025/index.html) · Curriculare Orientierung (keine Einzelbelege für alle Fachaussagen); Beispiele und Aufgaben eigenständig erstellt · Zuletzt abgerufen: 2026-12-04 · [M12-L01](30-M12-L01.md), [M12-L02](30-M12-L02.md), [M12-L03](30-M12-L03.md)
+
+- [Universität des Saarlandes / Saarland University – Courses: Algorithms for Realtime Raytracing; Realistic Image Synthesis](https://graphics.cg.uni-saarland.de/courses/) · Curriculare Orientierung; Fachtexte und Aufgaben eigenständig, Einzelbelege noch zu prüfen · Zuletzt abgerufen: 2026-12-04 · [M13-L01](30-M13-L01.md), [M13-L02](30-M13-L02.md), [M13-L03](30-M13-L03.md)
+
+## Fachbelege zur Erweiterung {#S3}
+
+- [Khronos – Vulkan Guide: Compute Shaders](https://docs.vulkan.org/guide/latest/compute_shaders.html) · Workgroups, Shared Memory und Datenrennen (keine Bestätigung des Bandbreitenmodells) · Zuletzt abgerufen: 2026-12-04 · [M11-L01](30-M11-L01.md), [M11-L02](30-M11-L02.md), [M11-L03](30-M11-L03.md)
+
+- [Khronos – Vulkan Guide: Synchronization Examples](https://docs.vulkan.org/guide/latest/synchronization_examples.html) · Speicherabhängigkeiten zwischen Dispatches · Zuletzt abgerufen: 2026-12-04 · [M11-L01](30-M11-L01.md), [M12-L02](30-M12-L02.md)
+
+- [Khronos – Vulkan Samples: Using pipeline barriers efficiently](https://docs.vulkan.org/samples/latest/samples/performance/pipeline_barriers/README.html) · Auswirkung zu breiter Barrieren auf Überlappung; keine Benchmark-Zahlen · Zuletzt abgerufen: 2026-12-04 · [M12-L03](30-M12-L03.md)
+
+- [Pharr, Jakob and Humphreys – Physically Based Rendering, 4th ed.: Improving Efficiency](https://www.pbr-book.org/4ed/Monte_Carlo_Integration/Improving_Efficiency) · Importance Sampling, Varianz und Multiple Importance Sampling · Zuletzt abgerufen: 2026-12-04 · [M13-L03](30-M13-L03.md)
+
+- [Driscoll and Braun – Fundamentals of Numerical Computation: Stability](https://fncbook.com/stability/) · § 1.4: Kondition und Rückwärtsfehler; keine Prüfung des Strahlschnittbeispiels · Zuletzt abgerufen: 2026-12-04 · [M10-L01](30-M10-L01.md)
+
+- [Driscoll and Braun – Fundamentals of Numerical Computation: MINRES and conjugate gradients](https://fncbook.com/minrescg/) · § 8.6: Krylov-Verfahren und Voraussetzungen für CG · Zuletzt abgerufen: 2026-12-04 · [M10-L02](30-M10-L02.md)
+
+- [Driscoll and Braun – Fundamentals of Numerical Computation: Absolute stability](https://fncbook.com/absstab-diffusion/) · § 11.3: explizite Euler-Stabilität und Diffusion; 2D-Grenze im eigenen Beispiel hergeleitet · Zuletzt abgerufen: 2026-12-04 · [M10-L03](30-M10-L03.md)
+
+- [Lawrence Berkeley National Laboratory – The Roofline Model: Visualizing and Optimizing Performance](https://amcr.lbl.gov/departments/computer-science-department/ppan/roofline-performance-model/) · Einführung: arithmetische Intensität und Durchsatzgrenzen; keine Messwerte für das fiktive Beispiel · Zuletzt abgerufen: 2026-12-04 · [M11-L02](30-M11-L02.md)
+
+- [NVIDIA – CUDA Programming Guide: Advanced Kernel Programming](https://docs.nvidia.com/cuda/cuda-programming-guide/03-advanced/advanced-kernel-programming.html?hl=en-US) · SIMT, Warp-Ausführung und konkurrierende Schreibzugriffe; CUDA-spezifisches Beispiel, keine allgemeine Vulkan-Spezifikation · Zuletzt abgerufen: 2026-12-04 · [M11-L01](30-M11-L01.md), [M11-L03](30-M11-L03.md)
+
+- [Khronos – Vulkan Specification: Resource Creation](https://docs.vulkan.org/spec/latest/chapters/resources.html) · Resource Memory Association: Bindung von nicht-sparsamen Ressourcen · Zuletzt abgerufen: 2026-12-04 · [M12-L01](30-M12-L01.md)
+
+- [Khronos – Vulkan Specification: Resource Descriptors](https://docs.vulkan.org/spec/latest/chapters/descriptors.html) · Definition und Zugriff auf Shader-Ressourcen · Zuletzt abgerufen: 2026-12-04 · [M12-L01](30-M12-L01.md)
+
+- [Khronos – Vulkan Samples: Timestamp queries](https://docs.vulkan.org/samples/latest/samples/api/timestamp_queries/README.html) · Query-Pool und Umrechnung von Timestamp-Differenzen; keine Messung des eigenen Beispiels · Zuletzt abgerufen: 2026-12-04 · [M12-L03](30-M12-L03.md)
+
+- [Pharr, Jakob and Humphreys – Physically Based Rendering, 4th ed.: Bounding Volume Hierarchies](https://www.pbr-book.org/4ed/Primitives_and_Intersection_Acceleration/Bounding_Volume_Hierarchies) · BVH-Aufbau, Traversierung und Surface Area Heuristic; keine Hardware-Durchsatzgarantie · Zuletzt abgerufen: 2026-12-04 · [M13-L01](30-M13-L01.md)
+
+- [Yang, Liu and Salvi (2020) – A Survey of Temporal Antialiasing Techniques](https://research.nvidia.com/labs/rtr/publication/yang2020survey/) · Abstract: zeitliche Akkumulation und Historienvalidierung; Detailalgorithmus nicht anhand des Volltextes geprüft · Zuletzt abgerufen: 2026-12-04 · [M13-L02](30-M13-L02.md)
